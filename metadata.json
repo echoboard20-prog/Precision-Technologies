@@ -1,0 +1,6 @@
+{
+  "name": "Precision Technologies - AI CAD/CAM Industrial Automation Platform",
+  "description": "Automate 80% of CAD/CAM workflows with AI-driven geometric parsing, deterministic safety guardrails, real-time 2D/3D visualizers, and production-grade CNC G-code & SolidWorks API generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
